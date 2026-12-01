@@ -1,0 +1,16 @@
+﻿Complete File Verification History
+Report Generated,28-11-2026 08:33:03 PM
+
+File Name,File Path,Date and Time,Verification Status,Original SHA-256,Current SHA-256
+sample.txt,C:\Users\HP\OneDrive\Desktop\mtech\File_Integrity_Checker\test_files\sample.txt,27-11-2026 11:07:47 AM,UNMODIFIED,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a
+sample.txt,C:\Users\HP\OneDrive\Desktop\mtech\File_Integrity_Checker\test_files\sample.txt,28-11-2026 08:10:15 PM,UNMODIFIED,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a
+sample1.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample1.txt,28-11-2026 08:16:19 PM,UNMODIFIED,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a
+sample2.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample2.txt,28-11-2026 08:16:19 PM,UNMODIFIED,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+sample1.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample1.txt,28-11-2026 08:17:28 PM,MODIFIED,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a,29371e725b13c4ad5db95333557eacbc8494ab04a7ba51d0d4be7ade5e644017
+sample2.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample2.txt,28-11-2026 08:17:28 PM,UNMODIFIED,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+sample1.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample1.txt,28-11-2026 08:18:39 PM,MODIFIED,c8a264b59069091cabd440b92c55cffcc7900a8b9f627344e222c2c0fbc0692a,29371e725b13c4ad5db95333557eacbc8494ab04a7ba51d0d4be7ade5e644017
+sample2.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample2.txt,28-11-2026 08:18:39 PM,UNMODIFIED,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+sample3.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample3.txt,28-11-2026 08:18:39 PM,NOT REGISTERED,,
+sample1.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample1.txt,28-11-2026 08:30:27 PM,MODIFIED,29371e725b13c4ad5db95333557eacbc8494ab04a7ba51d0d4be7ade5e644017,cd502762b788564875390e1a8dce2d446aed244975c4ef3fe79d4b06d6d5635e
+sample2.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample2.txt,28-11-2026 08:30:27 PM,UNMODIFIED,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+sample3.txt,C:/Users/HP/OneDrive/Desktop/mtech/File_Integrity_Checker/test_files/sample3.txt,28-11-2026 08:30:27 PM,UNMODIFIED,58fc0d3720b58f45fef9ab9f09b2f9197f2feed883c70bb1b464b48b5eaeacee,58fc0d3720b58f45fef9ab9f09b2f9197f2feed883c70bb1b464b48b5eaeacee

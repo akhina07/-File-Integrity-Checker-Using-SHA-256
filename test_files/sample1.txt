@@ -1,0 +1,5 @@
+This is my original file.
+This file is used to test SHA-256 integrity verification.
+This content was modified for security testing.
+hello
+welcome home
